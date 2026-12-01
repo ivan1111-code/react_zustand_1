@@ -1,0 +1,68 @@
+.favorites {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.favoritesItems {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.favoritesItem {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 50%;
+    height: 50px;
+    background-color: white;
+    border-radius: 0.5dvh;
+}
+
+.description {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding-left: 30px;
+}
+
+.options {
+    display: flex;
+    position: absolute;
+    right: 0;
+    height: 100%;
+}
+
+.star, .more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
+
+.star{
+    background-color: rgb(255, 0, 0);
+}
+
+.more {
+    background-color: rgb(245, 245, 19);
+}
+
+.emptyFavorites {
+    width: 100px;
+    position: absolute;
+    left: 50%;
+    right: 50%;
+    translate: -50% -50%;
+}

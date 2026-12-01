@@ -1,0 +1,74 @@
+.product {
+    position: relative;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    background-color: rgb(238, 237, 237);
+    transition: all 0.1s ease;
+}
+
+.product:hover {
+    transform: scale(1.03);
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    gap: 10px;
+}
+
+.title, .price {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.addTotalRemove {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 30px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.qtySection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(247, 247, 248);
+    border-radius: 0.5dvh;
+}
+
+.removeBtn, .addBtn {
+    border: 0;
+    color: white;
+    font-size: x-large;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.removeBtn {
+    background-color: rgb(223, 7, 7);
+}
+
+.addBtn {
+    background-color: rgb(20, 184, 20);
+}
+
+.viewBtn {
+    border: 1px solid black;
+    width: 80%;
+    height: 10%;
+    cursor: pointer;
+}
+
+.favorites {
+    cursor: pointer;
+    width: 80%;
+    height: 10%;
+    border: 1px solid black;
+}

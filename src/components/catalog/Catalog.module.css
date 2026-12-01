@@ -1,0 +1,49 @@
+.catalog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.catalogHead {
+    color: white;
+}
+
+.filters {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    width: 490px;
+    padding: 10px;           
+    height: 50px;
+    flex: 0 0 50px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.filterOption {
+    width: 100px;
+    height: 100%;
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5dvh;
+    cursor: pointer;
+    background-color: rgb(250, 250, 250);
+    transition: all 0.1s ease;
+}
+
+.filterOption:hover {
+    transform: scale(1.03);
+}
+
+.products {
+    padding: 0px 0px 50px 0px;
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-auto-rows: 200px;
+    gap: 20px;
+}
